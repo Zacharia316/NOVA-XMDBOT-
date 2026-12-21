@@ -14,7 +14,7 @@
 */
 
 module.exports = {
-  TELEGRAM_TOKEN: '8956855022:AAGie6bIdl9AOKTo44rMIqq_SlwDWoWEYik',
+  TELEGRAM_TOKEN: '',
   OWNER_ID: 6817804856,
   BOT_NAME: 'NOVA-XMD™©®✓',
   DEFAULT_PREFIX: '.',
